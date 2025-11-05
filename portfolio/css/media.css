@@ -1,0 +1,11 @@
+
+@media(max-width:991px){
+    .banner-img{
+        width: 75%;
+        margin: 0 auto;
+    }
+    .about-img{
+        width: 75%;
+        margin: 0 auto;
+    }
+}
